@@ -1,0 +1,45 @@
+
+[
+  {
+    \"title\": \"The Future of JavaScript Frameworks\",
+    \"speakers\": [\"Jane Doe\"],
+    \"category\": [\"JavaScript\", \"Web Development\"],
+    \"duration\": 60,
+    \"description\": \"A deep dive into the trends and future of popular JavaScript frameworks like React, Vue, and Angular.\"
+  },
+  {
+    \"title\": \"Building Scalable APIs with Node.js\",
+    \"speakers\": [\"John Smith\"],
+    \"category\": [\"Node.js\", \"API\", \"Backend\"],
+    \"duration\": 60,
+    \"description\": \"Learn how to design and build APIs that can handle millions of requests, using Node.js and best practices.\"
+  },
+  {
+    \"title\": \"CSS Grid and Flexbox: A Modern Approach to Layout\",
+    \"speakers\": [\"Emily White\"],
+    \"category\": [\"CSS\", \"Frontend\"],
+    \"duration\": 60,
+    \"description\": \"Master the power of CSS Grid and Flexbox to create complex and responsive layouts with ease.\"
+  },
+  {
+    \"title\": \"Introduction to Machine Learning with TensorFlow.js\",
+    \"speakers\": [\"David Green\", \"Sarah Black\"],
+    \"category\": [\"Machine Learning\", \"JavaScript\"],
+    \"duration\": 60,
+    \"description\": \"Explore the exciting world of machine learning directly in your browser with TensorFlow.js.\"
+  },
+  {
+    \"title\": \"WebAssembly: The Next Frontier\",
+    \"speakers\": [\"Chris Blue\"],
+    \"category\": [\"WebAssembly\", \"Performance\"],
+    \"duration\": 60,
+    \"description\": \"An introduction to WebAssembly and how it's changing the landscape of web development.\"
+  },
+  {
+    \"title\": \"State Management in Modern Web Apps\",
+    \"speakers\": [\"Maria Rodriguez\"],
+    \"category\": [\"State Management\", \"React\", \"Frontend\"],
+    \"duration\": 60,
+    \"description\": \"A comprehensive overview of different state management patterns and libraries for large-scale applications.\"
+  }
+]
